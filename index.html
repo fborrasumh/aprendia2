@@ -66,6 +66,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
 .chat{border-radius:12px;padding:14px 16px}.chat.bad{background:#fbefed}.chat.good{background:var(--pan)}.chat .lab{font-weight:700;font-size:16px;margin-bottom:8px}.chat.bad .lab{color:var(--bad)}.chat.good .lab{color:var(--tea)}.chat .msg{background:#fff;border-radius:10px;padding:9px 12px;font-size:16.5px;line-height:1.4;margin-bottom:8px}.chat .msg.me{margin-left:40px;background:#dfe9e6}.chat .res{font-size:15.5px;font-weight:600;margin-top:4px}
 .steps{padding-left:1.4em}.steps li{font-size:18px;line-height:1.4}.steps li+li{margin-top:9px}
 .check{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}.check p{font-size:20px;padding-left:36px;position:relative;margin:0}.check p::before{content:"✓";position:absolute;left:0;top:-2px;width:26px;height:26px;border-radius:6px;background:var(--tea);color:#fff;font-size:17px;display:grid;place-items:center}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px}.faq h3{font-size:19px;color:var(--tea);margin-bottom:4px}.faq p{font-size:17px;line-height:1.4}
 /* nav */
 #bar{position:fixed;left:0;bottom:0;height:4px;background:var(--acc);transition:width .2s}
 #num{position:fixed;right:16px;bottom:12px;color:#a9bab6;font-size:14px}
@@ -237,6 +238,21 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
 
 <!-- 9 -->
 <section class="slide">
+  <p class="k">En cada rama, una tarea concreta</p>
+  <h2 style="max-width:none;font-size:38px">Que la IA ayude a pensar, sin pensar por el estudiante</h2>
+  <div class="cols3" style="gap:16px">
+    <div class="card"><h3>Ciencias de la salud</h3><p>Entrevistar a un paciente simulado sin que la IA dé el diagnóstico. <span class="mut">Como FamilIA.</span></p></div>
+    <div class="card"><h3>Derecho</h3><p>Resolver un caso con la norma verificada sin que la IA redacte el dictamen. <span class="mut">Como AdministrativIA.</span></p></div>
+    <div class="card"><h3>Ingeniería</h3><p>Resolver un circuito con pistas graduadas; el código comprueba el resultado. <span class="mut">Como CircuitIA.</span></p></div>
+    <div class="card"><h3>Empresa y economía</h3><p>Tomar una decisión con datos: la IA pregunta por los supuestos y no elige por el estudiante.</p></div>
+    <div class="card"><h3>Ciencias</h3><p>Diseñar un experimento: la IA pregunta por las variables y el control antes de dar el visto bueno.</p></div>
+    <div class="card"><h3>Comunicación y humanidades</h3><p>Contrastar fuentes: la IA ayuda a investigar, pero no escribe el texto.</p></div>
+  </div>
+  <p style="margin-top:20px;font-size:20px">Se define por <b>lo que el estudiante hace</b>, no por el temario: esa es la tarea que la app entrena.</p>
+</section>
+
+<!-- 10 -->
+<section class="slide">
   <p class="k">De la evidencia al diseño</p>
   <h2>Cada app se encarga con tres partes</h2>
   <div class="cols3">
@@ -248,7 +264,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   <p class="mut small" style="margin-top:12px">La tercera parte es la capa socrática: la convierte en tutor (Bastani). La fijas en RediseñIA y la app la exige en cada llamada a la IA. Sin ella, la app es un chatbot con otro nombre.</p>
 </section>
 
-<!-- 10 -->
+<!-- 11 -->
 <section class="slide">
   <p class="k">Qué incorpora cada app de asignatura</p>
   <h2>Cada principio de la evidencia tiene su traducción en la app</h2>
@@ -264,7 +280,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   </table>
 </section>
 
-<!-- 11 -->
+<!-- 12 -->
 <section class="slide">
   <p class="k">Ejemplos del catálogo</p>
   <h2>Apps de asignatura en grados muy distintos</h2>
@@ -289,7 +305,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   <p class="src">Más de 200 herramientas, con apps de asignatura en 16 grados y 9 másteres de la UMH. Catálogo completo, con DOI de Zenodo para cada app: <a href="https://fborrasumh.github.io/ia/">fborrasumh.github.io/ia</a></p>
 </section>
 
-<!-- 12 -->
+<!-- 13 -->
 <section class="slide">
   <p class="k">La oportunidad</p>
   <h2 style="max-width:none">Por qué puede cambiar la universidad iberoamericana</h2>
@@ -304,7 +320,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   <p style="margin-top:22px;font-size:21px"><b>Un profesor, una asignatura, una app.</b> Cada participante del curso suma una asignatura más.</p>
 </section>
 
-<!-- 13 -->
+<!-- 14 -->
 <section class="slide">
   <p class="k">El curso</p>
   <h2 style="max-width:none;font-size:38px">De tu guía docente a tu app con DOI</h2>
@@ -328,7 +344,27 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   <p class="src">Los mismos cinco pasos que usa <a href="https://fborrasumh.github.io/campusia2/">CampusIA</a> para desplegar grados enteros en una universidad.</p>
 </section>
 
-<!-- 14 -->
+<!-- 15 -->
+<section class="slide">
+  <p class="k">Cómo avanzas en el curso</p>
+  <h2 style="max-width:none;font-size:38px">Saltas lo que ya sabes y cada tramo termina con un reto</h2>
+  <div class="flow" style="margin:6px 0 20px">
+    <div class="node"><b>Diagnóstico</b>unas preguntas sobre tu asignatura y lo que ya sabes de IA</div>
+    <div class="arr">→</div>
+    <div class="node"><b>Tu itinerario</b>las píldoras grabadas que necesitas, sin repetir lo que dominas</div>
+    <div class="arr">→</div>
+    <div class="node"><b>Cuatro retos</b>cada uno entrega una parte de tu app</div>
+  </div>
+  <div class="rules" style="grid-template-columns:repeat(4,1fr)">
+    <div><b>1</b><h3>La ficha</h3><p>Tu guía docente en RediseñIA, con la capa socrática definida.</p></div>
+    <div><b>2</b><h3>El prototipo</h3><p>La primera versión de tu app, construida con Forja.</p></div>
+    <div><b>3</b><h3>La prueba</h3><p>Revisas todo el contenido y la pruebas con estudiantes.</p></div>
+    <div class="acc"><b>4</b><h3>La publicación</h3><p>GitHub Pages, DOI de Zenodo y entrada en la galería.</p></div>
+  </div>
+  <p class="mut" style="margin-top:18px;font-size:18px">Píldoras cortas, para encajar entre clases. Y un guía con capa socrática te acompañará: te preguntará y te dará pistas, pero no te hará la ficha (en preparación).</p>
+</section>
+
+<!-- 16 -->
 <section class="slide">
   <p class="k">Tu entrega</p>
   <h2 style="max-width:none;font-size:38px">La app que entregas cumple ocho requisitos</h2>
@@ -345,7 +381,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   <p class="mut" style="margin-top:22px;font-size:19px">Los requisitos son también la rúbrica: sabes desde el primer día qué se evalúa.</p>
 </section>
 
-<!-- 15 -->
+<!-- 17 -->
 <section class="slide">
   <p class="k">La clave de IA del estudiante</p>
   <h2>Cada estudiante pone su propia clave de API</h2>
@@ -362,7 +398,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   </div>
 </section>
 
-<!-- 16 -->
+<!-- 18 -->
 <section class="slide">
   <p class="k">Costes controlados</p>
   <h2>Nadie paga más de lo que decide</h2>
@@ -389,7 +425,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   </div>
 </section>
 
-<!-- 17 -->
+<!-- 19 -->
 <section class="slide">
   <p class="k">La clave de IA del estudiante</p>
   <h2 style="max-width:none;font-size:36px;margin-bottom:10px">¿Qué modelo elegir?</h2>
@@ -414,7 +450,7 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   <p class="src" style="padding-top:8px">Precios en USD por millón de tokens, entrada / salida. Tarifas base de OpenAI a finales de 2026 (fuente: LISDATA); de Anthropic y de la API de pago de Gemini, consultadas el 18 de noviembre de 2026. Gemini 3.8 Flash, precio de lanzamiento hasta el 31 de diciembre (después, 1,50 / 7,50). Detalle en <a href="https://fborrasumh.github.io/ia/#clave">fborrasumh.github.io/ia</a>.</p>
 </section>
 
-<!-- 18 -->
+<!-- 20 -->
 <section class="slide">
   <p class="k">Con los pies en el suelo</p>
   <h2 style="max-width:none">Lo que la app no promete, y cómo se protege</h2>
@@ -430,12 +466,26 @@ table{border-collapse:collapse;width:100%;font-size:19px}th,td{text-align:left;p
   </table>
 </section>
 
-<!-- 19 -->
+<!-- 21 -->
+<section class="slide">
+  <p class="k">Preguntas frecuentes</p>
+  <h2 style="max-width:none;font-size:38px">Lo que suele preguntar el profesorado</h2>
+  <div class="faq">
+    <div><h3>¿Tengo que saber programar?</h3><p>No. Describes tu asignatura y Forja construye la app; tú revisas y apruebas el contenido.</p></div>
+    <div><h3>¿No basta con pedirle a ChatGPT que haga de tutor?</h3><p>No. La capa socrática la fijas tú, va en cada llamada a la IA y el estudiante no puede quitarla. El contenido sale de tu guía docente.</p></div>
+    <div><h3>¿Cómo sé que la IA no se equivoca?</h3><p>Todo entra como «pendiente» hasta que lo apruebas, y lo calculable lo comprueba el código.</p></div>
+    <div><h3>¿Cuánto tiempo me lleva?</h3><p>1 ECTS, a tu ritmo, con píldoras grabadas cortas. Saltas lo que ya sabes.</p></div>
+    <div><h3>¿Cuánto les cuesta a mis estudiantes?</h3><p>Céntimos por sesión con su clave. Sin clave, todo lo evaluable funciona igual.</p></div>
+    <div><h3>¿Qué gano yo?</h3><p>Una app publicada con DOI en la que figuras como autor, el certificado de la UMH y una asignatura que hace pensar.</p></div>
+  </div>
+</section>
+
+<!-- 22 -->
 <section class="slide cover">
   <p class="k">Siguiente paso</p>
   <h2 style="max-width:none">Misma IA, otro encargo. Dos puertas para empezar.</h2>
   <div class="cols" style="gap:28px">
-    <div class="card" style="background:#fff"><h3>Si eres profesor</h3><p>Haz tu app con capa socrática en el curso AprendIA: 1 ECTS, virtual, con certificado y DOI.</p><p style="margin-top:12px"><b>Inscripción:</b> <span class="mut">[enlace pendiente]</span></p></div>
+    <div class="card" style="background:#fff"><h3>Si eres profesor</h3><p>Haz tu app con capa socrática en el curso AprendIA: 1 ECTS, virtual, con certificado y DOI.</p><p style="margin-top:12px"><b>¿Qué asignatura quieres transformar?</b> Déjanos tu nombre, correo, universidad y asignatura: <span class="mut">[enlace del formulario pendiente]</span></p></div>
     <div class="card acc" style="background:#fff"><h3>Si diriges una universidad</h3><p>Despliega un grado entero, con herramientas y formación para que tu equipo siga solo.</p><p style="margin-top:12px"><a href="https://fborrasumh.github.io/campusia2/"><b>fborrasumh.github.io/campusia2</b></a></p></div>
   </div>
   <p class="src" style="font-size:14px">Referencias: Bastani et al., <i>PNAS</i> 2025 · Kestin et al., <i>Scientific Reports</i> 2025 · Kulik y Fletcher, <i>Review of Educational Research</i> 2016 · Ng, <i>The Batch</i>, 11 dic. 2026 · Catálogo: <a href="https://fborrasumh.github.io/ia/">fborrasumh.github.io/ia</a></p>
